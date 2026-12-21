@@ -4,82 +4,93 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hyunho Cho</title>
-  <meta name="description" content="Hyunho Cho, RCI Lab, Kyung Hee University.">
+  <meta name="author" content="Hyunho Cho">
+  <meta name="description" content="Hyunho Cho, M.S. student at the RCI Lab, Kyung Hee University, working on robot manipulation.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="page">
 
-  <header class="intro">
-    <div class="intro-text">
-      <h1>Hyunho Cho</h1>
-      <p class="affil">M.S. student, advised by Prof. <a href="https://rcilab.khu.ac.kr/people/">Sanghyun Kim</a><br><a href="https://rcilab.khu.ac.kr/">RCI Lab</a>, Kyung Hee University</p>
+  <header class="bio">
+    <div class="bio-text">
+      <h1 class="name">Hyunho Cho</h1>
+      <p class="degree">M.S. student, advised by Prof. <a href="https://rcilab.khu.ac.kr/people/">Sanghyun Kim</a><br><a href="https://rcilab.khu.ac.kr/">RCI Lab</a>, Kyung Hee University</p>
       <p>I work on robot manipulation: contact-rich assembly with learned policies, planning for chemistry lab automation, bimanual manipulation, and controllers that combine learning with classical control.</p>
-      <ul class="links">
-        <li><a href="mailto:chohh7391@khu.ac.kr">chohh7391@khu.ac.kr</a></li>
-        <!-- later: <li><a href="cv.pdf">CV</a></li> -->
-        <!-- later: <li><a href="https://scholar.google.com/citations?user=...">Google Scholar</a></li> -->
-        <li><a href="https://github.com/chohh7391">GitHub</a></li>
-      </ul>
+      <p class="bio-links">
+        <a href="mailto:chohh7391@khu.ac.kr">Email</a>
+        <!-- later: &nbsp;/&nbsp; <a href="cv.pdf">CV</a> -->
+        <!-- later: &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user=...">Scholar</a> -->
+        &nbsp;/&nbsp; <a href="https://github.com/chohh7391">GitHub</a>
+      </p>
     </div>
-    <!-- later: <img class="photo" src="assets/photo.jpg" width="140" height="170" alt="Hyunho Cho"> -->
+    <!-- later: photo. Uncomment this block and put the image at assets/photo.jpg.
+    <div class="bio-photo">
+      <a href="assets/photo.jpg"><img src="assets/photo.jpg" width="400" height="400" alt="Hyunho Cho"></a>
+    </div>
+    -->
   </header>
 
-  <section id="publications">
+  <section class="section-header">
     <h2>Publications</h2>
+  </section>
 
-    <article class="paper featured">
-      <figure class="paper-figure">
-        <a href="https://rcilab.khu.ac.kr/FIRe/"><img src="assets/fire-tasks.jpg" width="1100" height="528" alt="The three real-robot assembly tasks used in FIRe: Peg Insert, Gear Mesh, and Nut Thread."></a>
-      </figure>
-      <div class="paper-body">
-        <h3><a href="https://rcilab.khu.ac.kr/FIRe/">FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with Vision-Language-Action Models</a></h3>
-        <p class="authors">Bohyeong Pak<sup>*</sup>, <b>Hyunho Cho</b><sup>*</sup>, Haeseong Lee<sup>&dagger;</sup>, Sanghyun Kim<sup>&dagger;</sup></p>
-        <p class="venue">IEEE Robotics and Automation Letters (RA-L), accepted December 2026</p>
-        <p class="note"><sup>*</sup>Equal contribution &nbsp;<sup>&dagger;</sup>Co-corresponding authors</p>
-        <p>A frozen, fine-tuned VLA model plans action chunks. A residual policy trained in simulation observes wrist force and corrects each action at the control rate. Training uses a sparse success reward and a task-agnostic force term, with no task-specific dense reward. The policy transfers zero-shot to a torque-controlled arm. On Peg Insert, Gear Mesh, and Nut Thread, success improves over the VLA policy by 64.5 percentage points on average and by up to 90.0. The same residual also improves &pi;<sub>0.5</sub> and OpenVLA without retraining.</p>
-        <ul class="paper-links">
-          <li><a href="https://rcilab.khu.ac.kr/FIRe/">Project page</a></li>
-          <li><a href="https://rcilab.khu.ac.kr/FIRe/paper.pdf">Paper (PDF)</a></li>
-          <li><a href="https://rcilab.khu.ac.kr/FIRe/#video">Video</a></li>
-          <li><a href="https://github.com/RCILab/FIRe">Code</a></li>
-          <!-- later: DOI and arXiv links for FIRe -->
-        </ul>
-        <details class="fig-more">
-          <summary>Method overview</summary>
-          <img src="assets/fire-overview.jpg" width="1400" height="544" alt="FIRe overview: the VLA outputs action chunks and the force-aware residual policy adds a correction at every control step." loading="lazy">
-        </details>
+  <section class="papers">
+
+    <article class="paper highlighted">
+      <div class="paper-media">
+        <a href="https://rcilab.khu.ac.kr/FIRe/"><img src="assets/fire-thumb.jpg" width="180" height="180" alt="Gear Mesh task from FIRe: a torque-controlled arm placing a gear on a shaft."></a>
+      </div>
+      <div class="paper-info">
+        <a href="https://rcilab.khu.ac.kr/FIRe/" class="papertitle">FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with Vision-Language-Action Models</a>
+        <div class="paper-authors">Bohyeong Pak*, <strong>Hyunho Cho</strong>*, Haeseong Lee&dagger;, <a href="https://rcilab.khu.ac.kr/people/">Sanghyun Kim</a>&dagger;</div>
+        <div class="paper-venue"><em>IEEE Robotics and Automation Letters (RA-L)</em>, accepted December 2026</div>
+        <div class="paper-links">
+          <a href="https://rcilab.khu.ac.kr/FIRe/">project page</a> /
+          <a href="https://rcilab.khu.ac.kr/FIRe/paper.pdf">paper</a> /
+          <a href="https://rcilab.khu.ac.kr/FIRe/#video">video</a> /
+          <a href="https://github.com/RCILab/FIRe">code</a>
+          <!-- later: / <a href="https://doi.org/...">DOI</a> / <a href="https://arxiv.org/abs/...">arXiv</a> -->
+        </div>
+        <p class="paper-desc">A residual policy trained in simulation reads wrist force and corrects a frozen VLA policy's actions at the control rate. It transfers zero-shot to a real torque-controlled arm and raises success on Peg Insert, Gear Mesh, and Nut Thread by 64.5 percentage points on average.</p>
+        <p class="paper-note">* equal contribution, &dagger; co-corresponding authors</p>
       </div>
     </article>
 
     <article class="paper">
-      <h3><a href="https://rcilab.khu.ac.kr/auto_chem/">LLM-Guided Tool-Aware Task and Motion Planning for Chemistry Lab Automation</a></h3>
-      <p class="authors">Bohyeong Pak<sup>*</sup>, <b>Hyunho Cho</b><sup>*</sup>, Sanghyun Kim</p>
-      <p class="venue">Submitted to IEEE Access, 2026</p>
-      <p class="note"><sup>*</sup>Equal contribution</p>
-      <p>A planning framework for robotic chemistry experiments. A lightweight LLM turns a natural-language instruction into a validated XDL protocol and picks an end-effector for each step. A batched, optimization-based task and motion planner then produces trajectories that respect collision and orientation constraints, and sensor-feedback skills handle tool changing and pouring.</p>
-      <ul class="paper-links">
-        <li><a href="https://rcilab.khu.ac.kr/auto_chem/">Project page</a></li>
-      </ul>
+      <div class="paper-media">
+        <a href="https://rcilab.khu.ac.kr/auto_chem/"><img src="assets/chem-thumb.jpg" width="180" height="180" alt="Robot arm on a lab bench with beakers, a scale, and fiducial markers."></a>
+      </div>
+      <div class="paper-info">
+        <a href="https://rcilab.khu.ac.kr/auto_chem/" class="papertitle">LLM-Guided Tool-Aware Task and Motion Planning for Chemistry Lab Automation</a>
+        <div class="paper-authors">Bohyeong Pak*, <strong>Hyunho Cho</strong>*, <a href="https://rcilab.khu.ac.kr/people/">Sanghyun Kim</a></div>
+        <div class="paper-venue"><em>Submitted to IEEE Access</em>, 2026</div>
+        <div class="paper-links">
+          <a href="https://rcilab.khu.ac.kr/auto_chem/">project page</a>
+        </div>
+        <p class="paper-desc">A lightweight LLM turns a natural-language instruction into a validated XDL protocol and picks an end-effector for each step. A batched, optimization-based task and motion planner then produces trajectories that respect collision and orientation constraints.</p>
+        <p class="paper-note">* equal contribution</p>
+      </div>
     </article>
+
   </section>
 
-  <section id="research">
-    <h2>Research</h2>
+  <section class="section-header">
+    <h2>Ongoing work</h2>
+  </section>
 
-    <div class="item">
-      <h3>Reducing internal wrench in bimanual manipulation <span class="tag">TRuCE &middot; ongoing</span></h3>
+  <section class="topics">
+    <div class="topic">
+      <span class="topic-title">Reducing internal wrench in bimanual manipulation</span> <span class="topic-tag">(TRuCE)</span>
       <p>When two arms hold the same object, they can push or pull against each other through it. This project aims to reduce that internal force during bimanual tasks.</p>
     </div>
-
-    <div class="item">
-      <h3>Agent-selected classical controllers <span class="tag">ongoing</span></h3>
+    <div class="topic">
+      <span class="topic-title">Agent-selected classical controllers</span>
       <p>An agent chooses among standard controllers during a task and adds constraints to them.</p>
     </div>
   </section>
 
-  <footer class="foot">
-    <p>Last updated December 2026.</p>
+  <footer class="site-footer">
+    <p>Last updated December 2026. Design adapted from Jon Barron's website <a href="https://github.com/jonbarron/jonbarron.github.io">source code</a>.</p>
   </footer>
 
 </main>
